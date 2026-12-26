@@ -63,6 +63,11 @@
         رابطه = "stylesheet"
         نشانی = "https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap"
     پایان
+    پیوند سر:
+        رابطه = "icon"
+        نوع = "image/x-icon"
+        نشانی = "favicon.ico"
+    پایان
     جعبه:
         عرض = 100%
         بیشینه عرض = 1180
